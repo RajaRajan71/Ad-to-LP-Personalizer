@@ -35,7 +35,9 @@ A high-performance AI tool designed for **Conversion Rate Optimization (CRO)**. 
 
 ### **3. Solving Inconsistent Outputs**
 * **Deterministic Calibration:** The model is locked at a **Temperature of 0.2**. This ensures professional, predictable, and repeatable business logic across all test cases.
-
+## 📄 Product Documentation (PRD)
+Detailed strategy on Risk Mitigation, AI Guardrails, and Product Roadmap can be found here:
+**[View Google Doc](https://docs.google.com/document/d/1HrirY1Zt_hOukJuOjby0KjK7hxN0yi0h7Y6izKwF4zo/edit?usp=sharing)**
 ---
 
 ## 📦 Installation & Setup
