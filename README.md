@@ -6,6 +6,31 @@ A high-performance AI tool designed for **Conversion Rate Optimization (CRO)**. 
 **[View Live Application](https://rajarajan71-ad-to-lp-personalizer-app-ghotuh.streamlit.app/)**
 
 ---
+## 📸 Application Demo
+
+### 🏠 Home Page
+
+The landing page where users upload an advertisement image and provide the target landing page URL for AI-powered personalization.
+
+![Home](images/ad_to_lp_home.png)
+
+---
+
+### 📥 Ad Upload & Landing Page Input
+
+Users upload an advertisement creative and enter the destination landing page URL. The system extracts visual cues from the ad and analyzes the existing landing page to understand its messaging and brand voice.
+
+![Input](images/ad_to_lp_input.png)
+
+---
+
+### 🤖 AI-Powered Personalized Landing Page
+
+The AI generates an optimized hero section—including a compelling headline, supporting subtext, and call-to-action—ensuring strong message match between the advertisement and the landing page to improve conversion potential.
+
+![AI Output](images/ad_to_lp_chat_output.png)
+
+---
 
 ## 🛠️ Tech Stack
 * **LLM Core:** Llama 4 Scout (via Groq LPU) for sub-second multimodal inference.
